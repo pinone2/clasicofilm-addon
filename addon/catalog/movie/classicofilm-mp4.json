@@ -1,0 +1,570 @@
+{
+  "metas": [
+    {
+      "id": "tt0047264",
+      "type": "movie",
+      "name": "Cuando ruge la marabunta",
+      "year": 1954,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhm6AwfkpUQG9K1WP_z1u-nT18KTGxsbl3IqLBuzFPifTNSRsPjOchmCqBQpLansRFHMUo7AvIO4c9NfuWkrNSZ70p8q62E3oQeGumVN4NIPBPPubklXKQoW2oVinTPVjvkn7hiFDi-m9k98hr3zancjrxfE1iBFPds6BbcKVPPx9Jd8rzTnrLQpcElyGvT/s320/75305782-5e5a-41ca-8cfc-904a5f8f84b9.png",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhm6AwfkpUQG9K1WP_z1u-nT18KTGxsbl3IqLBuzFPifTNSRsPjOchmCqBQpLansRFHMUo7AvIO4c9NfuWkrNSZ70p8q62E3oQeGumVN4NIPBPPubklXKQoW2oVinTPVjvkn7hiFDi-m9k98hr3zancjrxfE1iBFPds6BbcKVPPx9Jd8rzTnrLQpcElyGvT/s320/75305782-5e5a-41ca-8cfc-904a5f8f84b9.png"
+    },
+    {
+      "id": "tt0097441",
+      "type": "movie",
+      "name": "Tiempos de gloria",
+      "year": 1989,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaJRSXi5QD9NmJCysVPzZVUW0fRZOq3ZkgSKrZA-vgfb-pL5aW4ndxbsijTvDatt9Wdqk27FCj99G5qIrMWEIGJaKeJk4YDQtAtq3AXIwmdulfoKlXWmE03YBh4sAObk4uGxumTWiEToGb4VtwVK-UO9RmGcQDEtkaDpwZjpETqxTKNj2uOhmIqXMvxKkb/s320/glory-4k--4k-uhd-neu.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaJRSXi5QD9NmJCysVPzZVUW0fRZOq3ZkgSKrZA-vgfb-pL5aW4ndxbsijTvDatt9Wdqk27FCj99G5qIrMWEIGJaKeJk4YDQtAtq3AXIwmdulfoKlXWmE03YBh4sAObk4uGxumTWiEToGb4VtwVK-UO9RmGcQDEtkaDpwZjpETqxTKNj2uOhmIqXMvxKkb/s320/glory-4k--4k-uhd-neu.jpg"
+    },
+    {
+      "id": "tt0035616",
+      "type": "movie",
+      "name": "Bombardero heroico",
+      "year": 1943,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh03xVYNdhPmtHVpGz43KbVXroi1VRauiB3Biu07_6JwedKSyrPNk7XY8Cr_nta4jDMV5oaGngp_zESklEVWTddF6zVLBfBy5DQLNvHZZe-HXl9tk5XgGMRv1ol3EhNg-L1Ey2q0UptJejqObQldiuQWqXJqxLpzgfi2r80z8geMro2L8aobjFxvb7GUA/s320/force.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh03xVYNdhPmtHVpGz43KbVXroi1VRauiB3Biu07_6JwedKSyrPNk7XY8Cr_nta4jDMV5oaGngp_zESklEVWTddF6zVLBfBy5DQLNvHZZe-HXl9tk5XgGMRv1ol3EhNg-L1Ey2q0UptJejqObQldiuQWqXJqxLpzgfi2r80z8geMro2L8aobjFxvb7GUA/s320/force.jpg",
+      "description": "Segunda Guerra Mundial (1939-1945). Historia de la tripulación de un bombardero estadounidense B-17 que combate en el Pacífico. \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
+    },
+    {
+      "id": "tt0048728",
+      "type": "movie",
+      "name": "Atrapa a un ladrón",
+      "year": 1955,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBCl-OvPWZ0PA3Di3J5ig1BM03oNwNREGB74gLCWGNWcxQdiTBv4nl6phT18dD9yGMCL5-J_LrFJt9j6XhssOp9IRff17tBFwx6yK5YhmMIB1tuZ0bu4vmBnUqSVXb1Is4W6SRJ2i05DbdhC09GFrIZ3TKGkJ9hghUhoU7EWxyMgE-t3kNZPA9mIrxa_Om/s320/13c07ffd-b59b-4824-87e7-8ddd5506d1c8.png",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBCl-OvPWZ0PA3Di3J5ig1BM03oNwNREGB74gLCWGNWcxQdiTBv4nl6phT18dD9yGMCL5-J_LrFJt9j6XhssOp9IRff17tBFwx6yK5YhmMIB1tuZ0bu4vmBnUqSVXb1Is4W6SRJ2i05DbdhC09GFrIZ3TKGkJ9hghUhoU7EWxyMgE-t3kNZPA9mIrxa_Om/s320/13c07ffd-b59b-4824-87e7-8ddd5506d1c8.png"
+    },
+    {
+      "id": "tt0078748",
+      "type": "movie",
+      "name": "Alien, el octavo pasajero",
+      "year": 1979,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdhjJuuwwARQss-R1ymG5a2jbhnvKq0wX0c2gVT02VaXaMd2D4zpoLeRQxsGnsxDslr8xk_jc3N_Jpvjk27cXm9wWz1oapCoQvxVxk5fY8U7Er1Tp4LDdR7Lk6FtvdLpHGHIHMi8G2F9G3/s320/alien.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdhjJuuwwARQss-R1ymG5a2jbhnvKq0wX0c2gVT02VaXaMd2D4zpoLeRQxsGnsxDslr8xk_jc3N_Jpvjk27cXm9wWz1oapCoQvxVxk5fY8U7Er1Tp4LDdR7Lk6FtvdLpHGHIHMi8G2F9G3/s320/alien.jpg",
+      "description": "De regreso a la Tierra, la nave de carga Nostromo interrumpe su viaje y despierta a sus siete tripulantes. El ordenador central, MADRE, ha detectado la misteriosa transmisión de una forma de vida desconocida, procedente de un planeta cercano aparentemente deshabitado. La nave se dirige entonces al extraño planeta para investigar el origen de la comunicación. \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
+    },
+    {
+      "id": "tt0091790",
+      "type": "movie",
+      "name": "La chica de rosa",
+      "year": 1986,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgucVv3L1h345CGZKk9Je1YRxkg5wpCsi19beBxCd00JQqR9yOxmvsqaMQxYct3-zjsDh0r-ide0m69DynAW2g3a5CbqFJ9s43IVMxE9cNZPUfH_HuyhO_Nt0FMVkqKirzhtOV1z6eAFrOt-fNjWKHBU3W6HeQpKVGeo0HLUG7U1lwLMno58WWnCcEYkxK7/s320/large_8535582a-c2d8-4984-8544-13b8758b5531.jpeg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgucVv3L1h345CGZKk9Je1YRxkg5wpCsi19beBxCd00JQqR9yOxmvsqaMQxYct3-zjsDh0r-ide0m69DynAW2g3a5CbqFJ9s43IVMxE9cNZPUfH_HuyhO_Nt0FMVkqKirzhtOV1z6eAFrOt-fNjWKHBU3W6HeQpKVGeo0HLUG7U1lwLMno58WWnCcEYkxK7/s320/large_8535582a-c2d8-4984-8544-13b8758b5531.jpeg"
+    },
+    {
+      "id": "tt0046672",
+      "type": "movie",
+      "name": "20.000 leguas de viaje submarino",
+      "year": 1954,
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEhNqp4flXP4QIiw8lHGTa21QAJHpbD9CHcB_NHNUYKIMel9DClgAzZBiNT2GzOYVIwLCUMbuP8oR-KTs3Y9PSGQ5pfj2zpvi2ysik2CsYhuWm79oV8ofxeB4QEDFhbRgh9NDgwHhg4f26bDd8nMM8y9-E-1N0kFjH-PRmeHOoqgvrFMEfKfAjMWUOw2qw=s320",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEhNqp4flXP4QIiw8lHGTa21QAJHpbD9CHcB_NHNUYKIMel9DClgAzZBiNT2GzOYVIwLCUMbuP8oR-KTs3Y9PSGQ5pfj2zpvi2ysik2CsYhuWm79oV8ofxeB4QEDFhbRgh9NDgwHhg4f26bDd8nMM8y9-E-1N0kFjH-PRmeHOoqgvrFMEfKfAjMWUOw2qw=s320",
+      "description": "Adaptación de la novela homónima de Julio Verne. En 1870, debido a los relatos de marineros que aseguran haber visto un monstruo marino al sur del Pacífico, los Estados Unidos fletan un buque de guerra para destruir a la bestia que altera la tranquilidad de los mares. Pero, cuando el monstruo los ataca, de nada sirve todo su poderío bélico para evitar el desastre. Tras el hundimiento del buque, los tripulantes son rescatados por el propio \"monstruo\", que resulta ser un buque capaz de sumergirse en el mar, algo inédito hasta entonces. \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen"
+    },
+    {
+      "id": "tt0064030",
+      "type": "movie",
+      "name": "Ana de los mil días",
+      "year": 1969,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMKuO2b4F5dIoMTsObBM06jILBpQ8VW9C05drAWSLRgsjhAzCN39PshKCM_UiSwJUZATLMNhJhgAnN58A6w3Ve1BcyFtjquWmH5GT6oUpdkT9r6Z20wnYKfV_7-JqlN2o9g9eh7GXuCTqacqzLxwvYSNqDRa4IheZi-X-6fG3fzPEZLWmYBtkxhMMCyYkS/s320/71Z9MOUjIEL._AC_UF1000,1000_QL80_.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMKuO2b4F5dIoMTsObBM06jILBpQ8VW9C05drAWSLRgsjhAzCN39PshKCM_UiSwJUZATLMNhJhgAnN58A6w3Ve1BcyFtjquWmH5GT6oUpdkT9r6Z20wnYKfV_7-JqlN2o9g9eh7GXuCTqacqzLxwvYSNqDRa4IheZi-X-6fG3fzPEZLWmYBtkxhMMCyYkS/s320/71Z9MOUjIEL._AC_UF1000,1000_QL80_.jpg",
+      "description": "Enrique VIII de Inglaterra (1509-1547), casado con Catalina de Aragón, hija de los Reyes Católicos, se encapricha de Ana Bolena, una dama de la Corte, y decide casarse con ella. Pero, como el Papa no accede a concederle el divorcio, rompe con la Iglesia de Roma y crea la Iglesia Anglicana (Acta de Supremacía de 1534), convirtiéndose así en la suprema autoridad eclesiástica de Inglaterra. Años después, el rey acusa a Ana de alta traición y ordena que sea ejecutada \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
+    },
+    {
+      "id": "tt0041498",
+      "type": "movie",
+      "name": "La novia era él",
+      "year": 1949,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1RIPSNabYfgy_vIWla7p2YQxpw97uVYqJ8N6S6HCyY9ph9ZHf2LSqnxBp7cKKNV9hWvjAGQ6Bid9YAT-vbbX1aBYYq8eQfPbmYc0n21Bi3B6LktQKReJJoSm2YIkOpmhdVFnItNp7Dp1vZ-uKQBhwqkwA2fDAcyLPonhMX6wrF1U1_NLFF-7G0UXo3_1w/s320/Captura%20de%20pantalla_15-8-2026_103443_www.bing.com.jpeg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1RIPSNabYfgy_vIWla7p2YQxpw97uVYqJ8N6S6HCyY9ph9ZHf2LSqnxBp7cKKNV9hWvjAGQ6Bid9YAT-vbbX1aBYYq8eQfPbmYc0n21Bi3B6LktQKReJJoSm2YIkOpmhdVFnItNp7Dp1vZ-uKQBhwqkwA2fDAcyLPonhMX6wrF1U1_NLFF-7G0UXo3_1w/s320/Captura%20de%20pantalla_15-8-2026_103443_www.bing.com.jpeg"
+    },
+    {
+      "id": "tt0083658",
+      "type": "movie",
+      "name": "Blade Runner",
+      "year": 1982,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNRzx8Rdj3E17aPGhHkuAmb909KBT3hhfQ3qCquFXAUpCavyCiGa3Bojbz7UJLqEdSRsyVrb6oDEhZgBPOvymUOU4GLq9NhyJDTc4jG0znSHKM5pUuJr48iI5oQvFuw7-RwNBuRr7_3B4aqXGRLvBmoLWvyRGDBMdqZslY0je5Qq3AGGtfJmK24Ywfwg/s320/BD519-3.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNRzx8Rdj3E17aPGhHkuAmb909KBT3hhfQ3qCquFXAUpCavyCiGa3Bojbz7UJLqEdSRsyVrb6oDEhZgBPOvymUOU4GLq9NhyJDTc4jG0znSHKM5pUuJr48iI5oQvFuw7-RwNBuRr7_3B4aqXGRLvBmoLWvyRGDBMdqZslY0je5Qq3AGGtfJmK24Ywfwg/s320/BD519-3.jpg",
+      "description": "Noviembre de 2019. A principios del siglo XXI, la poderosa Tyrell Corporation creó, gracias a los avances de la ingeniería genética, un robot llamado Nexus 6, un ser virtualmente idéntico al hombre pero superior a él en fuerza y agilidad, al que se dio el nombre de Replicante. Estos robots trabajaban como esclavos en las colonias exteriores de la Tierra. Después de la sangrienta rebelión de un equipo de Nexus-6, los Replicantes fueron desterrados de la Tierra. Brigadas especiales de policía, los Blade Runners, tenían órdenes de matar a todos los que no hubieran acatado la condena. Pero a esto "
+    },
+    {
+      "id": "tt0064665",
+      "type": "movie",
+      "name": "Cowboy de medianoche",
+      "year": 1969,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtZpfapCC4HiQ1MiQpv1OhdKbkgwzwudS00MNoSKFeVvSSoWmK2izztKCnCp4roMG1pTxME5Txn4wpiy3nn63iZXTV5jJrFHasC5ut_TFDDOkuQd8s8wJp6tC1T9UeLF05aEqpiZEW4KBxxYSn48XzHYlLUovccdutORoOu_fhLBgMykyZ4cNLwXwA_kNo/s320/3366bad0-df1c-4b9e-adf2-fbd7a90fcdf8.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtZpfapCC4HiQ1MiQpv1OhdKbkgwzwudS00MNoSKFeVvSSoWmK2izztKCnCp4roMG1pTxME5Txn4wpiy3nn63iZXTV5jJrFHasC5ut_TFDDOkuQd8s8wJp6tC1T9UeLF05aEqpiZEW4KBxxYSn48XzHYlLUovccdutORoOu_fhLBgMykyZ4cNLwXwA_kNo/s320/3366bad0-df1c-4b9e-adf2-fbd7a90fcdf8.jpg"
+    },
+    {
+      "id": "tt0078856",
+      "type": "movie",
+      "name": "Más allá del Poseidón",
+      "year": 1979,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhdEODF42KkelTgfdve0JRcNeB51-wOe-TnvROz4YxFhgBitPUbYnpB3W0zo-8NK35_yfuejFmXU2Xqq8SfGbdv9dzH37AlbNWSSgGXUCkMFp-yGoM6TsFor8J1bXVCLcr2_hVfff9iJKULWlWWOQkHPJmx5WFLWEEelUR42WeRf__kkEPT4b4E5jRujK7s/s320/7b0d551f-e1e2-43bc-ad58-124c9a6860de.png",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhdEODF42KkelTgfdve0JRcNeB51-wOe-TnvROz4YxFhgBitPUbYnpB3W0zo-8NK35_yfuejFmXU2Xqq8SfGbdv9dzH37AlbNWSSgGXUCkMFp-yGoM6TsFor8J1bXVCLcr2_hVfff9iJKULWlWWOQkHPJmx5WFLWEEelUR42WeRf__kkEPT4b4E5jRujK7s/s320/7b0d551f-e1e2-43bc-ad58-124c9a6860de.png"
+    },
+    {
+      "id": "tt0040064",
+      "type": "movie",
+      "name": "Tres padrinos",
+      "year": 1948,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjG8o8VALdqayT3Wl6nTQRS9rRzupXOJblpjPZ3T5Qs45heZIlwZbbyAdzN9fiZOyZx2gvEwu-sceQ1BaaW4ciheTj5qlI1p45PJi1Zt7AHLgsrhh8jHmFB9bfhE6r9n5YqaFV8Q8l2qyPbDLzEMhkQNQDjspmsyUDx9i_YCjUuHCMoUNTZfgcxpf8n1whV/s320/OIP.webp",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjG8o8VALdqayT3Wl6nTQRS9rRzupXOJblpjPZ3T5Qs45heZIlwZbbyAdzN9fiZOyZx2gvEwu-sceQ1BaaW4ciheTj5qlI1p45PJi1Zt7AHLgsrhh8jHmFB9bfhE6r9n5YqaFV8Q8l2qyPbDLzEMhkQNQDjspmsyUDx9i_YCjUuHCMoUNTZfgcxpf8n1whV/s320/OIP.webp"
+    },
+    {
+      "id": "tt0067774",
+      "type": "movie",
+      "name": "Casta invencible",
+      "year": 1970,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggO3TuoBJNrTsI46Tk1Ta8WR1-qcdwsNW5Cgv0WM5H1NupPm6j8zz7T5qSlRuCRsge-hy78syk6n7KgOcs1_Giphj7NRG5cDXSAWwpv6auGc1108BQ84lB9DTk5c0fqd5zrHQNNbgLJc0I/s320/71feThSqB8L._AC_SL1226_.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggO3TuoBJNrTsI46Tk1Ta8WR1-qcdwsNW5Cgv0WM5H1NupPm6j8zz7T5qSlRuCRsge-hy78syk6n7KgOcs1_Giphj7NRG5cDXSAWwpv6auGc1108BQ84lB9DTk5c0fqd5zrHQNNbgLJc0I/s320/71feThSqB8L._AC_SL1226_.jpg",
+      "description": "Narra los esfuerzos de una familia de leñadores de Oregón por mantener a flote su negocio en medio de tiempos cambiantes y problemas con los sindicatos. \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
+    },
+    {
+      "id": "tt1051906",
+      "type": "movie",
+      "name": "El hombre invisible UHD",
+      "year": 1933,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGDMMpInvPPZOVTWvM2gU6466K8i9lUsa7JTwMYAXmwSPCB2h0b3nmNAgS5y9h1jDqTRmdhF10gAmoy9o_1YkjH5SC_y49UMx9FJSVWdkPMsW7E4wlZ6wVEjVQI5qnSOtpLnlzCakM_tqjpsB9SlCVEV9FWIvS6ZHyidaQzKrfbWOHivgx_Hi4ms-Ae8cE/s320/81ab64dc-2a59-4c0b-9dd4-f30df871617c.png",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGDMMpInvPPZOVTWvM2gU6466K8i9lUsa7JTwMYAXmwSPCB2h0b3nmNAgS5y9h1jDqTRmdhF10gAmoy9o_1YkjH5SC_y49UMx9FJSVWdkPMsW7E4wlZ6wVEjVQI5qnSOtpLnlzCakM_tqjpsB9SlCVEV9FWIvS6ZHyidaQzKrfbWOHivgx_Hi4ms-Ae8cE/s320/81ab64dc-2a59-4c0b-9dd4-f30df871617c.png"
+    },
+    {
+      "id": "tt0120915",
+      "type": "movie",
+      "name": "The Phantom",
+      "year": 1996,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2nLOJRvdo3vsiks6IB9O8cncTbAsxePXhAtmtVNVRtNAaCvZ_cGXhyphenhyphen0JT2CGIIe69Okv_LH77Wn-qnDiifWBLYH8hVdPrgybDgXPxDs4OyEdlGqL37xgbErJ5I7pKVTkOpkl28TZ_bf-KxvrlCGOeboD8n_dOj96SP_ixEBrR-R5-ScRZscIf54iQimgT/s320/81vST3SJ4BL._AC_SL1500_.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2nLOJRvdo3vsiks6IB9O8cncTbAsxePXhAtmtVNVRtNAaCvZ_cGXhyphenhyphen0JT2CGIIe69Okv_LH77Wn-qnDiifWBLYH8hVdPrgybDgXPxDs4OyEdlGqL37xgbErJ5I7pKVTkOpkl28TZ_bf-KxvrlCGOeboD8n_dOj96SP_ixEBrR-R5-ScRZscIf54iQimgT/s320/81vST3SJ4BL._AC_SL1500_.jpg"
+    },
+    {
+      "id": "tt0033870",
+      "type": "movie",
+      "name": "El halcón maltés",
+      "year": 1941,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggcXa_GeSlGD7iJDUO2ozwRB9pQqTLK7Icj0AGFit-Y5dGAEbinjwZtXfZqToZDnifvPH_Bk8E8LLuQQL6uPMmEVNdPOjXRhaHmJJWRMkqNPdrjoFTMCdVfHA-tIr9aZHx9hzH41JJg4GMjjyW91tMFifc3jT8Yo7EW9VFJOe1a72j3gPbgtR8Tpwg8SOe/s320/D_NQ_NP_711825-MLA96326972013_102025-O.webp",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggcXa_GeSlGD7iJDUO2ozwRB9pQqTLK7Icj0AGFit-Y5dGAEbinjwZtXfZqToZDnifvPH_Bk8E8LLuQQL6uPMmEVNdPOjXRhaHmJJWRMkqNPdrjoFTMCdVfHA-tIr9aZHx9hzH41JJg4GMjjyW91tMFifc3jT8Yo7EW9VFJOe1a72j3gPbgtR8Tpwg8SOe/s320/D_NQ_NP_711825-MLA96326972013_102025-O.webp"
+    },
+    {
+      "id": "tt0065377",
+      "type": "movie",
+      "name": "Aeropuerto",
+      "year": 1970,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5_Du3AE1JpZ1YB6tDI6m96iYrYlqpknmDXWKMCk1eglX6Innp4BgQMisEcJVNTsTp6Rkx_FPL2TSIxpNXUMyOGeGBLfw4jU6d0B1yL7_gFdN45R0XLdVyc3a-F0eU-AgNrjKoysbY9waOkAOMcW5O2uP1oaUCdKibTe8L5sdbCCcONtP1uMgF1BTEtvkV/s320/32ec6603-8010-4750-a944-e0c634e5b6c5.png",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5_Du3AE1JpZ1YB6tDI6m96iYrYlqpknmDXWKMCk1eglX6Innp4BgQMisEcJVNTsTp6Rkx_FPL2TSIxpNXUMyOGeGBLfw4jU6d0B1yL7_gFdN45R0XLdVyc3a-F0eU-AgNrjKoysbY9waOkAOMcW5O2uP1oaUCdKibTe8L5sdbCCcONtP1uMgF1BTEtvkV/s320/32ec6603-8010-4750-a944-e0c634e5b6c5.png"
+    },
+    {
+      "id": "tt0202677",
+      "type": "movie",
+      "name": "A sangre fría",
+      "year": 1967,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7hcURhvgb8dKp-5aZpbGDRn1iItLB32I_OdY3-X6RZER84mXkZ_CLUD92jlhep0gOgZnH4uug4hCikmBiI6POV1cN5iaE_x4IvVphLSGga4eSYI8RIR30Dy2G9BkdoD3phz5sYp9tVpa2d6g0znCrFkAgoWSowN_sZ7DARzJLDusBKAEX7d-AI0Fu-g/s320/81H4qjfWxML._SL1500_.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7hcURhvgb8dKp-5aZpbGDRn1iItLB32I_OdY3-X6RZER84mXkZ_CLUD92jlhep0gOgZnH4uug4hCikmBiI6POV1cN5iaE_x4IvVphLSGga4eSYI8RIR30Dy2G9BkdoD3phz5sYp9tVpa2d6g0znCrFkAgoWSowN_sZ7DARzJLDusBKAEX7d-AI0Fu-g/s320/81H4qjfWxML._SL1500_.jpg",
+      "description": "Adaptación de la novela homónima de Truman Capote. Un honrado granjero de Kansas lleva una vida tranquila con su esposa y sus dos hijos. No puede sospechar ni remotamente que él y su familia van a ser asesinados por dos ex-presidiarios con las facultades mentales perturbadas. \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
+    },
+    {
+      "id": "tt0145681",
+      "type": "movie",
+      "name": "El coleccionista UHD",
+      "year": 1965,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPE1asQpSHnX9LJV71DakXBRh4ReBo0yu82fA-bzZDB90Ox29om0kBKG_LG6m15mJbyNEwxnPz4kZ6INc1hyphenhyphenc8BOMXKP8BCwoVmTmq2a_ELanboT49Up3ztNHXAlIw8xg31KFVuPCcYdMJOkK7wN8NUAXMbO7hBGdJGOW8vh6USE-9Rtbi7tHuM6ty4JC9/s320/OIP.webp",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPE1asQpSHnX9LJV71DakXBRh4ReBo0yu82fA-bzZDB90Ox29om0kBKG_LG6m15mJbyNEwxnPz4kZ6INc1hyphenhyphenc8BOMXKP8BCwoVmTmq2a_ELanboT49Up3ztNHXAlIw8xg31KFVuPCcYdMJOkK7wN8NUAXMbO7hBGdJGOW8vh6USE-9Rtbi7tHuM6ty4JC9/s320/OIP.webp"
+    },
+    {
+      "id": "tt0102388",
+      "type": "movie",
+      "name": "Verano en Louisiana UHD",
+      "year": 1991,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhivhphUU_v5e3tBk4_lVUZ8279QPUKruc1j20oy-chEgwAitNMiCoTeI6sl2KQK1hF9u79djzeq7yPBKvP5Y4Dj4yAE2d5nxwyYnWUt4TmqeWiYCMfWUV3_70wERUf_uePNRvGGA0KYjbaasR67HzbH5NZAFTheQnf1DHhdX4xyCnnChX9NCTX086TpJL2/s320/267eee41-c1af-4943-9d14-c50e0f298d78.png",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhivhphUU_v5e3tBk4_lVUZ8279QPUKruc1j20oy-chEgwAitNMiCoTeI6sl2KQK1hF9u79djzeq7yPBKvP5Y4Dj4yAE2d5nxwyYnWUt4TmqeWiYCMfWUV3_70wERUf_uePNRvGGA0KYjbaasR67HzbH5NZAFTheQnf1DHhdX4xyCnnChX9NCTX086TpJL2/s320/267eee41-c1af-4943-9d14-c50e0f298d78.png"
+    },
+    {
+      "id": "tt0070903",
+      "type": "movie",
+      "name": "Tal como éramos UHD",
+      "year": 1973,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCA_-Ez8huV6JEomtFtAfiTvBS0g9M7b3iyFEPQFCxtY7krjdCc8vV8kzV0u7-sq8hxvF6uRozkB2RkTe1Pv3JJ9olsgPJGHoBkGamOmmGckotuFKUD5XnTcMXTMljZPmPXQZIMr-ErKptqHK07a9OLwyW5bISYhNuouQQdLgLduEvCu5BffNXQnUL0fVG/s320/way_we_were_blu-ray.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCA_-Ez8huV6JEomtFtAfiTvBS0g9M7b3iyFEPQFCxtY7krjdCc8vV8kzV0u7-sq8hxvF6uRozkB2RkTe1Pv3JJ9olsgPJGHoBkGamOmmGckotuFKUD5XnTcMXTMljZPmPXQZIMr-ErKptqHK07a9OLwyW5bISYhNuouQQdLgLduEvCu5BffNXQnUL0fVG/s320/way_we_were_blu-ray.jpg"
+    },
+    {
+      "id": "tt0094631",
+      "type": "movie",
+      "name": "Alien nación UHD",
+      "year": 1988,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhO2DKIL_HbA9dOV187Sg2lhJ4pSEdSBxKDu9e6kl7qDrSS_vzpwF35CncP3-84_0XjQLGH9auk9UA0cs41YoFoLof-WLQa0WX4FU207b57UZE7PWjPGliZ5jn0Qj6gIs-F_G0jnSiQE7P1xq4bIq9ysc92amYsSy77mRZg8sZZL05dhfGDkGBQfbqJuPPG/s320/2ae6331e-7ea8-4f43-adde-871a04bb9200.png",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhO2DKIL_HbA9dOV187Sg2lhJ4pSEdSBxKDu9e6kl7qDrSS_vzpwF35CncP3-84_0XjQLGH9auk9UA0cs41YoFoLof-WLQa0WX4FU207b57UZE7PWjPGliZ5jn0Qj6gIs-F_G0jnSiQE7P1xq4bIq9ysc92amYsSy77mRZg8sZZL05dhfGDkGBQfbqJuPPG/s320/2ae6331e-7ea8-4f43-adde-871a04bb9200.png"
+    },
+    {
+      "id": "tt0062622",
+      "type": "movie",
+      "name": "2001: Una odisea del espacio",
+      "year": 1968,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgtkNWPM8cuGXLIBQsTzULCscIe1JWADoYjiKawT7cAoCh2lf9CUyOGBytWz5G306tdllV7FXrgwsq8BMtmSo3CIn7jCKs7MGSdPpbxoqSv1Fbgf9Jcbf39B2nW6A54N0hBMvfP87_qJ4J8/s320/2001.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgtkNWPM8cuGXLIBQsTzULCscIe1JWADoYjiKawT7cAoCh2lf9CUyOGBytWz5G306tdllV7FXrgwsq8BMtmSo3CIn7jCKs7MGSdPpbxoqSv1Fbgf9Jcbf39B2nW6A54N0hBMvfP87_qJ4J8/s320/2001.jpg",
+      "description": "La película de ciencia-ficción por excelencia de la historia del cine narra los diversos periodos de la historia de la humanidad, no sólo del pasado, sino también del futuro. Hace millones de años, antes de la aparición del \"homo sapiens\", unos primates descubren un monolito que los conduce a un estadio de inteligencia superior. Millones de años después, otro monolito, enterrado en una luna, despierta el interés de los científicos. Por último, durante una misión de la NASA, HAL 9000, una máquina dotada de inteligencia artificial, se encarga de controlar todos los sistemas de una nave espacial "
+    },
+    {
+      "id": "tt0061735",
+      "type": "movie",
+      "name": "Adivina quién viene esta noche",
+      "year": 1967,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUrS3xB4MfdY21ZRSPsA-b1oapVeNcrMBP7DaRaGjOXhT963iu50-jAg74QVJNUpAJMmhEZYFezxAi0S9rD7ymOUpZF9RbSAXn5XnkqWP1ZyOSEprT_eACLJ4_XDzYrFTt6UwOf17OE_el/s320/817viIiZ6jL._AC_SL1500_.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUrS3xB4MfdY21ZRSPsA-b1oapVeNcrMBP7DaRaGjOXhT963iu50-jAg74QVJNUpAJMmhEZYFezxAi0S9rD7ymOUpZF9RbSAXn5XnkqWP1ZyOSEprT_eACLJ4_XDzYrFTt6UwOf17OE_el/s320/817viIiZ6jL._AC_SL1500_.jpg",
+      "description": "Una joven de familia acomodada lleva a casa, para presentárselo a sus padres, a su novio, un médico negro con el que tiene la intención de casarse. A pesar de ser personas de ideas liberales, sus padres se sienten muy confundidos, especialmente el padre, que teme que un matrimonio interracial no traiga más que problemas a su hija. \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
+    },
+    {
+      "id": "tt0046876",
+      "type": "movie",
+      "name": "La mujer y el monstruo",
+      "year": 1954,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj5IvMZVrDTNOa1dSndBQA7PgG7Z7KhZ-4SYCSBWMLUH-KIW5bdAE9EPbUoSyiSWMs2TG9-7tSEo1uFQqUNjjc2qgJpZk8LQyCroocVdoKKcWynDN35Fx6kPN0-0_XqJeliUaSxtSRDKGzhPgOGLQTYKsXAoDpLKGtlYeVpk8LGOb6aF771Qw-icAc0lZDn/s320/Captura%20de%20pantalla_12-11-2026_191632_www.bing.com.jpeg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj5IvMZVrDTNOa1dSndBQA7PgG7Z7KhZ-4SYCSBWMLUH-KIW5bdAE9EPbUoSyiSWMs2TG9-7tSEo1uFQqUNjjc2qgJpZk8LQyCroocVdoKKcWynDN35Fx6kPN0-0_XqJeliUaSxtSRDKGzhPgOGLQTYKsXAoDpLKGtlYeVpk8LGOb6aF771Qw-icAc0lZDn/s320/Captura%20de%20pantalla_12-11-2026_191632_www.bing.com.jpeg"
+    },
+    {
+      "id": "tt0064757",
+      "type": "movie",
+      "name": "007 al servicio secreto de su Majestad",
+      "year": 1969,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqs88XPJz7GUPWhMlor_VeVIlftJlOs7pg2uTuwoBeFcm2u8uHET91fIMJ_AXQPfYmUxVRu57bN5-3gV2_zpfdtFqz_3d0dXWJjMyV1sUF78rjQaaZe79G-Zf9jwsVdIYyECUZTCny_FA44ZmC11M8OXJNS5EA5ZY8cOMxW0A0K6cCK3hLwCcjiP35hg/s320/007.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqs88XPJz7GUPWhMlor_VeVIlftJlOs7pg2uTuwoBeFcm2u8uHET91fIMJ_AXQPfYmUxVRu57bN5-3gV2_zpfdtFqz_3d0dXWJjMyV1sUF78rjQaaZe79G-Zf9jwsVdIYyECUZTCny_FA44ZmC11M8OXJNS5EA5ZY8cOMxW0A0K6cCK3hLwCcjiP35hg/s320/007.jpg",
+      "description": "Tras la marcha temporal de Connery, el actor australiano George Lazenby toma el relevo en esta nueva aventura del agente británico 007, que en esta ocasión se asocia a un mafioso -con una atractiva hija Tracy Di Vicenzo (Diana Rigg)-, para unir sus fuerzas en la lucha conta la malvada organización Spectra. Ambientada en los alpes suizos, el malvado Stavro Blofeld (Telly Savalas) amenaza al mundo entero con un malvado plan: desarrollar y lanzar una peligrosa bacteria que podría acabar con millones de personal en todo el planeta. \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allo"
+    },
+    {
+      "id": "tt0082334",
+      "type": "movie",
+      "name": "El ente",
+      "year": 1982,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnzwfIfXrEcQrS8vGf1SboR8fkHqwUu2Hq5rmThQFHOpwdwlpa5-TPVwZqDqUvFIrWiz2wamC831tdAe_eledNIlOLXVArD-Y0JNW2_kN_OtArZlX5FLlp65G81boQ4sun8b2UYC-JMohs/s320/81pBzaJhXyL._SL1500_.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnzwfIfXrEcQrS8vGf1SboR8fkHqwUu2Hq5rmThQFHOpwdwlpa5-TPVwZqDqUvFIrWiz2wamC831tdAe_eledNIlOLXVArD-Y0JNW2_kN_OtArZlX5FLlp65G81boQ4sun8b2UYC-JMohs/s320/81pBzaJhXyL._SL1500_.jpg",
+      "description": "Presuntamente basada en hechos reales, narra el relato de una madre soltera (Barbar Hershey) perseguida y violada por un ser demoniaco que acude a la ayuda de un psiquiatra (Ron Silver), pero él cree que todo está en su cabeza... \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
+    },
+    {
+      "id": "tt0073113",
+      "type": "movie",
+      "name": "Hindenburg",
+      "year": 1975,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgiRuLLTeQsNXldSIm6wklo1Kp1Lo2CS1IPwiU7csTpDs-tpriiC8vg5y-r6R5L-AtHLQGb2s4jQLsQjWeXkLZcPKGQizubFntkzwEMXXsEGMNz261iIkVCZrR7X70ReDTjTuYwSwhFxSDo/s320/81lAze03k-L._SL1400_.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgiRuLLTeQsNXldSIm6wklo1Kp1Lo2CS1IPwiU7csTpDs-tpriiC8vg5y-r6R5L-AtHLQGb2s4jQLsQjWeXkLZcPKGQizubFntkzwEMXXsEGMNz261iIkVCZrR7X70ReDTjTuYwSwhFxSDo/s320/81lAze03k-L._SL1400_.jpg",
+      "description": "El 16 de mayo de 1937, el dirigible alemán Hindenburg, gloria de la Alemania nazi, vuela hacia Nueva York con una bomba de relojería. Los esfuerzos del coronel Ritter (George C. Scott), héroe de la Luftwaffe, para desactivarla son inútiles. \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
+    },
+    {
+      "id": "tt0087365",
+      "type": "movie",
+      "name": "Greystoke, la leyenda de Tarzán",
+      "year": 1984,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8o3PopNUfCqwNclBjuQhbcvFQlBKNv-agM2cwlyNtAs21SLJb22_itjllsPYoSxmOd5yyZ-lcHJ85TKofeMsW_AZKdFTgbic4LTjILbzfgSN3t1wLCnY-TymukNk3bh8Rnk8QnUMQxLdBI64wv_xIniDPDSFCNkI8gsV3jAFSLNmb9Gdqnueg4AtVCuOM/s320/ad6f9b84-b694-419a-9fcf-0011bb0e5f3f.png",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8o3PopNUfCqwNclBjuQhbcvFQlBKNv-agM2cwlyNtAs21SLJb22_itjllsPYoSxmOd5yyZ-lcHJ85TKofeMsW_AZKdFTgbic4LTjILbzfgSN3t1wLCnY-TymukNk3bh8Rnk8QnUMQxLdBI64wv_xIniDPDSFCNkI8gsV3jAFSLNmb9Gdqnueg4AtVCuOM/s320/ad6f9b84-b694-419a-9fcf-0011bb0e5f3f.png"
+    },
+    {
+      "id": "tt0099422",
+      "type": "movie",
+      "name": "Dick Tracy",
+      "year": 1990,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJJ6yuvziGRr-mtoqTd2Iypq4Jmewpo-At4F9cB-oOKUPSV3yrbKO9JBFsMruak4WymSI1jGk0LO6KjplPIMuR3-IJ_fnxcrchmYeVHboyBxg2baFcb9_7G1oy0n4IIAtZSC4pJeE-TRFYSJ_rqcWagsf0DRwh1mDimRg2rHD9cA7VseWbEf1dXYhqwLp6/s320/61aLEIlOqIS._AC_SL1000_.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJJ6yuvziGRr-mtoqTd2Iypq4Jmewpo-At4F9cB-oOKUPSV3yrbKO9JBFsMruak4WymSI1jGk0LO6KjplPIMuR3-IJ_fnxcrchmYeVHboyBxg2baFcb9_7G1oy0n4IIAtZSC4pJeE-TRFYSJ_rqcWagsf0DRwh1mDimRg2rHD9cA7VseWbEf1dXYhqwLp6/s320/61aLEIlOqIS._AC_SL1000_.jpg"
+    },
+    {
+      "id": "tt0071315",
+      "type": "movie",
+      "name": "Chinatown",
+      "year": 1974,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzXKnspL_T6qiqlCS7JKEendwOgAGz-qcp9ik0_kIW_iULdQG_4DW4kheuLzthCi-GTv5g0qMEOeMxKzQlJw73BXxuZ9Udfo4up8Y55WXq9txSlghyZpB4sH88H5lUgeXJ5R7fOvNbNMeF8W7l_LaLfUja8UNEbcbK_rLk2q2g0OtZPC3khTxV4ZWajK69/s320/$_57.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzXKnspL_T6qiqlCS7JKEendwOgAGz-qcp9ik0_kIW_iULdQG_4DW4kheuLzthCi-GTv5g0qMEOeMxKzQlJw73BXxuZ9Udfo4up8Y55WXq9txSlghyZpB4sH88H5lUgeXJ5R7fOvNbNMeF8W7l_LaLfUja8UNEbcbK_rLk2q2g0OtZPC3khTxV4ZWajK69/s320/$_57.jpg"
+    },
+    {
+      "id": "tt0091064",
+      "type": "movie",
+      "name": "La mosca",
+      "year": 1958,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqEdgrEQnhLpNHmQQciZdFb0TLzJh5mUH5NHUF5eYT_PmD2r1q38ykSpuWnKcZDKAYIikZRF49V2Ab32NfZC1C6scvjbgaMA6iP2plkSNHIoreBuBrq6p_nzYoWjuXsKY02fMzib6jOKsf/s320/mosca.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiqEdgrEQnhLpNHmQQciZdFb0TLzJh5mUH5NHUF5eYT_PmD2r1q38ykSpuWnKcZDKAYIikZRF49V2Ab32NfZC1C6scvjbgaMA6iP2plkSNHIoreBuBrq6p_nzYoWjuXsKY02fMzib6jOKsf/s320/mosca.jpg",
+      "description": "Tras experimentar en sí mismo una transferencia de materia, un científico observa cómo su cabeza y un brazo empiezan a modificarse. \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
+    },
+    {
+      "id": "tt0095647",
+      "type": "movie",
+      "name": "Arde Mississippi",
+      "year": 1988,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6_PjP4ofXvb3ehHgg_xJ0A1BS3vZiEu2-9-Q9easu-zWq6IytF5RbeLIVRzEgrA6XvvVtFHmQ9dIJcwzvGqJ_8EXFwx-n6oj7udyK48zSXg10buOQWYCDtQAdfRELrT0DXXDC7iqyc87jxKv12D-yB0x3Akdy6AWEwOMvCyYj3df36KOnzSmCkr1oeSym/s320/Sin%20t%C3%ADtulo.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6_PjP4ofXvb3ehHgg_xJ0A1BS3vZiEu2-9-Q9easu-zWq6IytF5RbeLIVRzEgrA6XvvVtFHmQ9dIJcwzvGqJ_8EXFwx-n6oj7udyK48zSXg10buOQWYCDtQAdfRELrT0DXXDC7iqyc87jxKv12D-yB0x3Akdy6AWEwOMvCyYj3df36KOnzSmCkr1oeSym/s320/Sin%20t%C3%ADtulo.jpg",
+      "description": "En 1964, en un pueblo sureño, donde el racismo está profundamente arraigado y el Ku Klux Klan reivindica violentamente la supremacía blanca, tres activistas defensores de los derechos humanos desaparecen sin dejar rastro. Dos agentes del FBI, de caracteres muy diferentes, se harán cargo de la investigación. \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
+    },
+    {
+      "id": "tt0105391",
+      "type": "movie",
+      "name": "Resplandor en la oscuridad",
+      "year": 1992,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaPMgKsALAZqjxbl1w0RLioob_KN3f3CISDEgpEYnCIP3PATR3HKOLMHXUWXi-jrytNgl9vf-accmMrBVuRmKuhtIqbdCkOmwEKcJNzi_AI5np86hSCOD8ejslWfDUiBinByR3oR-T7Yc4HDhoSG03bMmLlB1MatCetjBdTyditpAjMjDdm042_EMpZBXp/s320/image1786174811.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaPMgKsALAZqjxbl1w0RLioob_KN3f3CISDEgpEYnCIP3PATR3HKOLMHXUWXi-jrytNgl9vf-accmMrBVuRmKuhtIqbdCkOmwEKcJNzi_AI5np86hSCOD8ejslWfDUiBinByR3oR-T7Yc4HDhoSG03bMmLlB1MatCetjBdTyditpAjMjDdm042_EMpZBXp/s320/image1786174811.jpg"
+    },
+    {
+      "id": "tt0103594",
+      "type": "movie",
+      "name": "1492: La conquista del paraíso",
+      "year": 1992,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoJ0jQr33ZUJlFe0l8mi_6tbJdlKFfzxUE0Ux9s4tHp-UpDmxnbd8LRCO7SV_z9u3SXSgFsIZGp-rMFMXRR0k7hOfHNet4TLTV2PKICPFHd0sfQKIg9Hk9liIhdFmtjdXl6x1LlUoKF7St7m8UZB7Fj8XuSQNMfwrLZRIFwKGc5PkQnF2-ROdfVVBRr9AW/s320/foto%201.png",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoJ0jQr33ZUJlFe0l8mi_6tbJdlKFfzxUE0Ux9s4tHp-UpDmxnbd8LRCO7SV_z9u3SXSgFsIZGp-rMFMXRR0k7hOfHNet4TLTV2PKICPFHd0sfQKIg9Hk9liIhdFmtjdXl6x1LlUoKF7St7m8UZB7Fj8XuSQNMfwrLZRIFwKGc5PkQnF2-ROdfVVBRr9AW/s320/foto%201.png"
+    },
+    {
+      "id": "tt15318872",
+      "type": "movie",
+      "name": "La maldición del hombre lobo",
+      "year": 1961,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmjx-KsRCUvuHeRSkZ50iPSef1Qoe8HoqSDS5bwpgDR04REFcY4Fks7uZAvSrpnyZn7cwqTqc7WFFeEDDBWO4uBptlCf1VK2Q3IXWVzy03fnojFsvVQZ7Da4xngG4qPC9psULmobmJiSr1pkgadj3CQyj2846i847_rvQ3L5Zv3U8ZF_rZBlHfIv3hgBh3/s320/Captura%20de%20pantalla_29-7-2026_17269_th.bing.com.jpeg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmjx-KsRCUvuHeRSkZ50iPSef1Qoe8HoqSDS5bwpgDR04REFcY4Fks7uZAvSrpnyZn7cwqTqc7WFFeEDDBWO4uBptlCf1VK2Q3IXWVzy03fnojFsvVQZ7Da4xngG4qPC9psULmobmJiSr1pkgadj3CQyj2846i847_rvQ3L5Zv3U8ZF_rZBlHfIv3hgBh3/s320/Captura%20de%20pantalla_29-7-2026_17269_th.bing.com.jpeg"
+    },
+    {
+      "id": "tt0036775",
+      "type": "movie",
+      "name": "Perdición",
+      "year": 1944,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifqq1-5PWIhXNnVZsKttb4uJvEqh2o0LQ1muUn6P30jenUKwRbsr6lDj3onnlrp7_QbyKulqf6Oig9Rz9Ut1618_VOOGSaN1lq0NaC8e1OQukme69l1fomRKQiDyVitBi7qX3fxTCurpLm_wBLh4VSymzpnN72mno15zRxBbmFofKqKhCe4Vkp2zYlxJEZ/s320/640x640.webp",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifqq1-5PWIhXNnVZsKttb4uJvEqh2o0LQ1muUn6P30jenUKwRbsr6lDj3onnlrp7_QbyKulqf6Oig9Rz9Ut1618_VOOGSaN1lq0NaC8e1OQukme69l1fomRKQiDyVitBi7qX3fxTCurpLm_wBLh4VSymzpnN72mno15zRxBbmFofKqKhCe4Vkp2zYlxJEZ/s320/640x640.webp"
+    },
+    {
+      "id": "tt0085811",
+      "type": "movie",
+      "name": "Krull",
+      "year": 1983,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieG3rnwW2RCPZWJDOr7OGedsJzCxVptUgWATAV5GTdycwu4Ixb0QFqAPKMaVOXvPLrVZ-ReC0etFGtEyDARQYxP5weIM2Kbbw7IcYV1SErJCovZcgf8lpVzfjIejIRRSv41Xz8HA0ndK00eWFZ8evHko54JugQ2ok7i5-34pzkJer9JAfSie2WrIUHBkXt/s320/OIP.webp",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieG3rnwW2RCPZWJDOr7OGedsJzCxVptUgWATAV5GTdycwu4Ixb0QFqAPKMaVOXvPLrVZ-ReC0etFGtEyDARQYxP5weIM2Kbbw7IcYV1SErJCovZcgf8lpVzfjIejIRRSv41Xz8HA0ndK00eWFZ8evHko54JugQ2ok7i5-34pzkJer9JAfSie2WrIUHBkXt/s320/OIP.webp",
+      "description": "El planeta Krull es atacado por un monstruo y un ejército de alienígenas asesinos. Para hacerles frente, dos naciones enemigas deciden unir sus fuerzas por medio del matrimonio del príncipe Colwyn y la princesa Lyssa; pero el día de la boda, el palacio es asaltado, la princesa secuestrada y Colwyn herido. El príncipe deberá entonces encontrar una espada voladora para rescatar a la princesa y librar al planeta de tan terrible amenaza. \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
+    },
+    {
+      "id": "tt0052182",
+      "type": "movie",
+      "name": "Mesas separadas",
+      "year": 1958,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYqerPaSoOcrs07vsewXKcQgQtioDiPE2Zkk1Hr8F9z-Gfb8_0tmzQYDgHXXIkYKOUrE0Vg8o0wbx8iImAW3xcPrCMxZRLUOrb7aRjAZbmgALyhgQJTf-2GT4Oh_nNx2ObSLuTb7L3uPgP/s320/61vo3i7ct4L._AC_SL1082_.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYqerPaSoOcrs07vsewXKcQgQtioDiPE2Zkk1Hr8F9z-Gfb8_0tmzQYDgHXXIkYKOUrE0Vg8o0wbx8iImAW3xcPrCMxZRLUOrb7aRjAZbmgALyhgQJTf-2GT4Oh_nNx2ObSLuTb7L3uPgP/s320/61vo3i7ct4L._AC_SL1082_.jpg",
+      "description": "En un hotel al viejo estilo conviven desde hace tiempo varios huéspedes fijos. Un militar retirado, con una gloriosa hoja de servicios, que teme que un suceso poco honroso llegue a comprometerle, una madre estricta y decadente que vive con su hija, un matrimonio fracasado, un profesor de cultura griega... Viejas historias y nuevos problemas que se hacen carne viva entre los barrocos muros del hotel. \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
+    },
+    {
+      "id": "tt0118880",
+      "type": "movie",
+      "name": "Convictos en el aire",
+      "year": 1997,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgeVPc3ev0BMVYd5wrdVFFqBYMXP96RyOKZhQbeuQtELxt5MmJUAtao-jPmaw3h-B_pO-oh0XI0Uy2ZkWY6-eoWtcCzwS0V753zJgJ_A9oYMZJNdwnQEhImUKIFsBASAb-Cnj5KInxVoCvQumdTmVWF2N-CZW0l3u8d_m4i8E_Alr8XAHh1xNpYpIKIA-uy/s320/con%20air.png",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgeVPc3ev0BMVYd5wrdVFFqBYMXP96RyOKZhQbeuQtELxt5MmJUAtao-jPmaw3h-B_pO-oh0XI0Uy2ZkWY6-eoWtcCzwS0V753zJgJ_A9oYMZJNdwnQEhImUKIFsBASAb-Cnj5KInxVoCvQumdTmVWF2N-CZW0l3u8d_m4i8E_Alr8XAHh1xNpYpIKIA-uy/s320/con%20air.png"
+    },
+    {
+      "id": "tt0046695",
+      "type": "movie",
+      "name": "Alí Babá y los 40 ladrones",
+      "year": 1944,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnd3zU43ZGBRApcBExrTGxAs_F9qNM28I4ts8EtzSgzI6BDLxa79hVnpAkcI7P0IVSzQVec2IxVq54bDma8rWgebBeo9XqiPZBQ2yfx7G33V9aiv7MunlTf3xYMe63w_XBmiSe3L4_4Z2t8dgyG8njnzJpad_2YwqK3lNHuNVkOpJ4OEVRlOHXYUywyg/s320/71NV6PL2HVL._SL1056_.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnd3zU43ZGBRApcBExrTGxAs_F9qNM28I4ts8EtzSgzI6BDLxa79hVnpAkcI7P0IVSzQVec2IxVq54bDma8rWgebBeo9XqiPZBQ2yfx7G33V9aiv7MunlTf3xYMe63w_XBmiSe3L4_4Z2t8dgyG8njnzJpad_2YwqK3lNHuNVkOpJ4OEVRlOHXYUywyg/s320/71NV6PL2HVL._SL1056_.jpg",
+      "description": "Alí Babá, hijo del Califa de Bagdad, es criado y protegido por 40 ladrones tras la muerte de su padre a manos de los soldados de Hugalu Khan, un malvado que obtuvo la ayuda del traidor Cassim. Con el tiempo Alí se convierte en el líder de la banda de ladrones, decidido a luchar por la liberación de su país. \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
+    },
+    {
+      "id": "tt0064699",
+      "type": "movie",
+      "name": "Escuadrón 641",
+      "year": 1969,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEko1HKmNJRY3YL0j_oIDDnBvVGSssxE6fN-50txfEMAjQAMXdg0UTYYcUGj911iWBuTtA1oTZKSBQ71lS44gRsZcUVgzrJsgCTZ0aDGBx7UTUmfrsUVXG03h0DiBoOjlGMLFclg4McqITTEeYi5uyMQVUA1ev6gylZH9qnCASMQY7OZJqVIh_vaFUptsP/s320/Moskito-Bomber-DVD-3D.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEko1HKmNJRY3YL0j_oIDDnBvVGSssxE6fN-50txfEMAjQAMXdg0UTYYcUGj911iWBuTtA1oTZKSBQ71lS44gRsZcUVgzrJsgCTZ0aDGBx7UTUmfrsUVXG03h0DiBoOjlGMLFclg4McqITTEeYi5uyMQVUA1ev6gylZH9qnCASMQY7OZJqVIh_vaFUptsP/s320/Moskito-Bomber-DVD-3D.jpg"
+    },
+    {
+      "id": "tt36463894",
+      "type": "movie",
+      "name": "De-pre-dador",
+      "year": 1987,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6QzwjSgJio36gnaklxv54xcnWY7edqNs9k2orCheqZLkRV12ucxpJJOaVWDicyTXhzyI9yk8jMLaU8TqgEuKO6MgglLf3sNzxXMd2eFAtUnIH_pegKWJkPvoI8y1CCUvnpUd_R6vlxa2JwPgplD1LMZmbxQvwCYYd4oIHJL8DGBxo6jPI2rmtrYotQRtt/s320/91wOMeudVQL._AC_SL1500_.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6QzwjSgJio36gnaklxv54xcnWY7edqNs9k2orCheqZLkRV12ucxpJJOaVWDicyTXhzyI9yk8jMLaU8TqgEuKO6MgglLf3sNzxXMd2eFAtUnIH_pegKWJkPvoI8y1CCUvnpUd_R6vlxa2JwPgplD1LMZmbxQvwCYYd4oIHJL8DGBxo6jPI2rmtrYotQRtt/s320/91wOMeudVQL._AC_SL1500_.jpg"
+    },
+    {
+      "id": "tt0059399",
+      "type": "movie",
+      "name": "Lord Jim",
+      "year": 1965,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjndbAaOt08-AuWMqchxhpD-4GjEdDqUlkzv4TMepwOpt38HxS89b6HvK1vkidknVXuNi9sW2tMqFm5_0jsEgSG_zYPdi1GrSrRnD7qtSwpCiXooOGW4kJQbNCuKXlznrR05IjdxKkwe370qiWK3V7GceiUJ4Tkf-74GQ7031BDeC6wyZwFI6PSjyOhZXVp/s320/Captura%20de%20pantalla%202026-10-28%20173540.png",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjndbAaOt08-AuWMqchxhpD-4GjEdDqUlkzv4TMepwOpt38HxS89b6HvK1vkidknVXuNi9sW2tMqFm5_0jsEgSG_zYPdi1GrSrRnD7qtSwpCiXooOGW4kJQbNCuKXlznrR05IjdxKkwe370qiWK3V7GceiUJ4Tkf-74GQ7031BDeC6wyZwFI6PSjyOhZXVp/s320/Captura%20de%20pantalla%202026-10-28%20173540.png"
+    },
+    {
+      "id": "tt0047849",
+      "type": "movie",
+      "name": "Conspiración de silencio",
+      "year": 1955,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPrNdKb9cRuqEc8mt0A_UZlMpb7Z2m9MvyryekDAy8wy4NcXI6LdwzS5j07QgZErc8_VKHalml0nxpe-vgt7sCb815JGixOpS361SjqoYjW7SKl0bmEj8mqtcYSZ_fuhyphenhyphenR6l6RbgJbPuku/s320/silencio_.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPrNdKb9cRuqEc8mt0A_UZlMpb7Z2m9MvyryekDAy8wy4NcXI6LdwzS5j07QgZErc8_VKHalml0nxpe-vgt7sCb815JGixOpS361SjqoYjW7SKl0bmEj8mqtcYSZ_fuhyphenhyphenR6l6RbgJbPuku/s320/silencio_.jpg",
+      "description": "En 1945, un hombre con un solo brazo llega al desolado pueblo de Black Rock. Es John MacReedy (Spencer Tracy) y busca a Joe Komaco, un granjero japonés cuyo hijo le salvó la vida durante la guerra. El comportamiento de los vecinos es extrañamente hostil y grosero, y las preguntas de MacReedy sobre Komaco no reciben respuesta. Es evidente que ocultan algo, lo que despierta la curiosidad del forastero, que no está dispuesto a irse antes de averiguar el terrible secreto que esconde Black Rock. \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
+    },
+    {
+      "id": "tt1509767",
+      "type": "movie",
+      "name": "Los tres mosqueteros",
+      "year": 1948,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhT_16m0-jvYFPsiRuf0uVcVfedCBRwv9kxW-9hTS5GbhUdIkSsuxhrSzf7kx0hwEYvwVf80gD5pB9EjFqMz7mO_978KV-QvoUCKzsLwjMRAh0XsNIqJsE2nXkA3wIaX1sWVToz-ej_0lvt3LszNnJKmBnoQH51sb0Jz9Y_wYo610b7Jwg6lekiSHOi-DHU/s320/Captura%20de%20pantalla%202026-10-26%20171519.png",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhT_16m0-jvYFPsiRuf0uVcVfedCBRwv9kxW-9hTS5GbhUdIkSsuxhrSzf7kx0hwEYvwVf80gD5pB9EjFqMz7mO_978KV-QvoUCKzsLwjMRAh0XsNIqJsE2nXkA3wIaX1sWVToz-ej_0lvt3LszNnJKmBnoQH51sb0Jz9Y_wYo610b7Jwg6lekiSHOi-DHU/s320/Captura%20de%20pantalla%202026-10-26%20171519.png"
+    },
+    {
+      "id": "tt0045061",
+      "type": "movie",
+      "name": "El hombre tranquilo",
+      "year": 1952,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTnq04JxuYgMSBasaVe13QHRD9jGJrzPzthMnJNueeOIBu0UBVUOGvx3WE3wELq36err8bbo1jmt1KyFNHx-AiSIT8ke-W_jQBACT-Be8OzfFFAoumrjFoM_mx31M7LOJvKNtOBhIt03Zv/s320/713zYFTRftL._SL1226_.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTnq04JxuYgMSBasaVe13QHRD9jGJrzPzthMnJNueeOIBu0UBVUOGvx3WE3wELq36err8bbo1jmt1KyFNHx-AiSIT8ke-W_jQBACT-Be8OzfFFAoumrjFoM_mx31M7LOJvKNtOBhIt03Zv/s320/713zYFTRftL._SL1226_.jpg",
+      "description": "Sean Thornton (John Wayne), un boxeador norteamericano, regresa a su Irlanda natal para recuperar su granja y olvidar su pasado. Nada más llegar se enamora de Mary Kate Danaher (Maureen O'Hara), una chica muy temperamental, aunque para conseguirla deberá luchar contra las costumbres locales, como el pago de la dote, y, además, contra la oposición del hermano de su prometida (Victor McLaglen). \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
+    },
+    {
+      "id": "tt0117002",
+      "type": "movie",
+      "name": "El secreto de Mary Reilly",
+      "year": 1996,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuukuV4aoDeC_h2jCulrIg4GSNUQQ5JahuxwETZqBkp2hdcsY3ljMTaRmYD5J7s6M5lfRH2BpqmqL9df47cRJPZ27QDKvKc2ICuNN8froS4alu2jX_lAav1g7Mhh00yVSeBQ6kzX6ndfLSkXWJCrpYo2ADx5j95MBMD0MYj6XoGer5wUFIxV3iDaexW5t7/s320/79776471_1348722535288546_4515443545150062592_n.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuukuV4aoDeC_h2jCulrIg4GSNUQQ5JahuxwETZqBkp2hdcsY3ljMTaRmYD5J7s6M5lfRH2BpqmqL9df47cRJPZ27QDKvKc2ICuNN8froS4alu2jX_lAav1g7Mhh00yVSeBQ6kzX6ndfLSkXWJCrpYo2ADx5j95MBMD0MYj6XoGer5wUFIxV3iDaexW5t7/s320/79776471_1348722535288546_4515443545150062592_n.jpg"
+    },
+    {
+      "id": "tt0052365",
+      "type": "movie",
+      "name": "Los vikingos",
+      "year": 1958,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRQMAVEHh4msWmop0vqsjSAKPxuelIye59tAA3xatV9rO7h-qEa_D82bvf213dXUs0rMiY1GLmcCgjj-l5lZhinJ1mMON55JXyeqEriwqeoBz7c6hKW8Qg34pCGILm1AwSgmZEDpX6ZiKBwDDdLsq1VUDv-w5eLOPjBIPEcqHnCXn-HhWGRZJ9rBG9SGu7/s320/4042564187878.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRQMAVEHh4msWmop0vqsjSAKPxuelIye59tAA3xatV9rO7h-qEa_D82bvf213dXUs0rMiY1GLmcCgjj-l5lZhinJ1mMON55JXyeqEriwqeoBz7c6hKW8Qg34pCGILm1AwSgmZEDpX6ZiKBwDDdLsq1VUDv-w5eLOPjBIPEcqHnCXn-HhWGRZJ9rBG9SGu7/s320/4042564187878.jpg",
+      "description": "En la Alta Edad Media, los vikingos o normandos (hombres del Norte) adoraban a Odin, el dios pagano de la guerra, que los guiaba a través de los mares cada vez que emprendían sus habituales incursiones de saqueo. Einar y Eric, hijos ambos del rey vikingo Ragnar -aunque ignoraban su parentesco-, se odiaban profundamente, pero se vieron obligados a luchar juntos para rescatar a la princesa Morgana, de la que ambos estaban enamorados, de las garras del rey de Inglaterra. \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
+    },
+    {
+      "id": "tt0141926",
+      "type": "movie",
+      "name": "U-571",
+      "year": 2000,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjXI38z58YCIXaeMMn70QWBUj1-82LiOHxSAG_HzSFxTaVDnRagMlOWXwkuYzZ631ku7EUK4gsGyAunwOr0PlU0ihvw2D-1zptq0b7mL-SDONyZPnEFNffJ0tk_XNKFLJZeFotZsva_RhfeNrmvuMdXuO8QcBMlSchF2wQdGV3GCA_2rSTphAY-1Hu7a3ui/s320/Copilot_20261012_091622.png",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjXI38z58YCIXaeMMn70QWBUj1-82LiOHxSAG_HzSFxTaVDnRagMlOWXwkuYzZ631ku7EUK4gsGyAunwOr0PlU0ihvw2D-1zptq0b7mL-SDONyZPnEFNffJ0tk_XNKFLJZeFotZsva_RhfeNrmvuMdXuO8QcBMlSchF2wQdGV3GCA_2rSTphAY-1Hu7a3ui/s320/Copilot_20261012_091622.png"
+    },
+    {
+      "id": "tt0062377",
+      "type": "movie",
+      "name": "Tobruk",
+      "year": 1967,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiq4-uEMigp5quGtlPAjOeG2V9-Ly1bDYtF5KHGYXArC4XTjPa0_LejvpM0i_cMJFSMLYyBhi5ar9XmC-vSSA58D_-eFDtRKLFg8dBVDRNrn0wWDtIzDEVeSrpVW-zI95OqEw1dFWGwIpvDX7HbDp9TMMu8KTahSfNtTXlQgZDOXFbDGVwx8IgTO5qtKrtv/s320/Nr-21878.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiq4-uEMigp5quGtlPAjOeG2V9-Ly1bDYtF5KHGYXArC4XTjPa0_LejvpM0i_cMJFSMLYyBhi5ar9XmC-vSSA58D_-eFDtRKLFg8dBVDRNrn0wWDtIzDEVeSrpVW-zI95OqEw1dFWGwIpvDX7HbDp9TMMu8KTahSfNtTXlQgZDOXFbDGVwx8IgTO5qtKrtv/s320/Nr-21878.jpg",
+      "description": "Septiembre de 1942. El frente del Norte de África fue uno de los más importantes de la Segunda Guerra Mundial. Rock Hudson y George Peppard forman parte de un comando integrado por ingleses y judíos alemanes, cuya misión es llegar a Tobruk y acabar con las reservas de combustible del ejército de Rommel, que avanza hacia Egipto con la intención de tomar el Canal de Suez. \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
+    },
+    {
+      "id": "tt0057225",
+      "type": "movie",
+      "name": "Los reyes del sol",
+      "year": 1963,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3rJFfhj4ceo6gkVCg-SrKiDIZZg3JaNm4POxBniPG96tugsb_OUWGmvtRsCYhPeagf9vkHcTAVrlKgv2jMwSytBQVT5ihVn4w0xaxsxqzoqwCBCHCpRIgtUVKoPybra4EPI5xGWgOsE2Qb1r9dCF-z0joTOd5ELL3np0iRzgmV3nOpA3wedZrtXiU6w/s320/los-reyes-del-sol-bd-1963-kings-of-the-sun-blu-ray-.webp",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3rJFfhj4ceo6gkVCg-SrKiDIZZg3JaNm4POxBniPG96tugsb_OUWGmvtRsCYhPeagf9vkHcTAVrlKgv2jMwSytBQVT5ihVn4w0xaxsxqzoqwCBCHCpRIgtUVKoPybra4EPI5xGWgOsE2Qb1r9dCF-z0joTOd5ELL3np0iRzgmV3nOpA3wedZrtXiU6w/s320/los-reyes-del-sol-bd-1963-kings-of-the-sun-blu-ray-.webp",
+      "description": "América precolombina. Una tribu maya, perseguida por feroces guerreros, se refugia en un lugar, donde se encuentra con miembros de otra tribu. Los jefes Balam y Águila Negra, se enfrentan, entre otras cosas, por el amor de una mujer. Adaptación de una novela de Elliott Arnold. ( \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
+    },
+    {
+      "id": "tt0120738",
+      "type": "movie",
+      "name": "Perdidos en el espacio",
+      "year": 1998,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGamLhCWAP_DhEfBSTi-0Ty4wYQVBi4Nnqro7t0X5OyyM8lY9bv3kMSYhcF_1aUuXev-JDrLgfYYaYRsmN3kDxkXLmKA9eXWMuoxLUWQJpx_vhhbAVWa0f5QwcWLG_gYUzp2oRo8ExeaI8fJrv1fEu8E81nr4Kh22rDFBSbJox371O8dM9eoqDGWjiBriV/s320/OIP.webp",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGamLhCWAP_DhEfBSTi-0Ty4wYQVBi4Nnqro7t0X5OyyM8lY9bv3kMSYhcF_1aUuXev-JDrLgfYYaYRsmN3kDxkXLmKA9eXWMuoxLUWQJpx_vhhbAVWa0f5QwcWLG_gYUzp2oRo8ExeaI8fJrv1fEu8E81nr4Kh22rDFBSbJox371O8dM9eoqDGWjiBriV/s320/OIP.webp"
+    },
+    {
+      "id": "tt32897959",
+      "type": "movie",
+      "name": "Cumbres borrascosas",
+      "year": 1939,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgugQiJaLRZRZ47D2Nh5zcyRo1NQKi2q-XIGkCfIMM85pH2PJpLAPQ5NeW0OGqKTsutEaaRouetnflHVZI28KqugrKzJo4Po90AuB3Dzai9AbPHwTZcB46yLUxO5ZYyBE1liX4RCcOv8HADLS1dUIeWbYVKlAIb57ElYIw0aFlQv8iKbT49Nz338W24K-0y/s320/descargar.png",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgugQiJaLRZRZ47D2Nh5zcyRo1NQKi2q-XIGkCfIMM85pH2PJpLAPQ5NeW0OGqKTsutEaaRouetnflHVZI28KqugrKzJo4Po90AuB3Dzai9AbPHwTZcB46yLUxO5ZYyBE1liX4RCcOv8HADLS1dUIeWbYVKlAIb57ElYIw0aFlQv8iKbT49Nz338W24K-0y/s320/descargar.png"
+    },
+    {
+      "id": "tt0061578",
+      "type": "movie",
+      "name": "Doce del patíbulo",
+      "year": 1967,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3ADrgD1CX3TmM4GFxDlK5FoqWHVI7CgY6EHvnxXfX3jnbEYv3xvz6Ox9RhtCkRo_bhlbQvaPhDNjvpBUE0PhCxF2ifXwWUDoMUAVQrTCC5kzvNiJfZrC_GjC7v45Mkm5zR6fQlIb6FZVftZ3_ljqiGwUulZfJZy6DlsN4rTEIbebl3fxFlmVgSqoRVLtk/s320/image.webp",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3ADrgD1CX3TmM4GFxDlK5FoqWHVI7CgY6EHvnxXfX3jnbEYv3xvz6Ox9RhtCkRo_bhlbQvaPhDNjvpBUE0PhCxF2ifXwWUDoMUAVQrTCC5kzvNiJfZrC_GjC7v45Mkm5zR6fQlIb6FZVftZ3_ljqiGwUulZfJZy6DlsN4rTEIbebl3fxFlmVgSqoRVLtk/s320/image.webp"
+    },
+    {
+      "id": "tt0061655",
+      "type": "movie",
+      "name": "El baile de los vampiros",
+      "year": 1967,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjivUNNCuBkQttmWOcW_2ZRLIPXpv7C9U_TFPuEQxvc9qiMstaaFwY0egTgNtcYzuwMvxaAceR_jhuJnc2-AcK617pJKMIzcVPvMzll91yL13jgHvnAvKOd-QytoEUifQ8ibBWI4ZSKI9Mr/s320/055ceb83483142abd0144ef39f94a5c6.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjivUNNCuBkQttmWOcW_2ZRLIPXpv7C9U_TFPuEQxvc9qiMstaaFwY0egTgNtcYzuwMvxaAceR_jhuJnc2-AcK617pJKMIzcVPvMzll91yL13jgHvnAvKOd-QytoEUifQ8ibBWI4ZSKI9Mr/s320/055ceb83483142abd0144ef39f94a5c6.jpg",
+      "description": "El doctor Abronsius y su ayudante Alfred, viajan por Transilvania para confirmar una teoría que afirma la existencia real de los vampiros y que tropieza con el escepticismo de sus colegas de la Universidad de Könisberg. Se detienen en una posada, cuyas paredes y ventanas están cubiertas de ristras de ajos, pero tanto los parroquianos como el posadero afirman que no existe ningún castillo por los alrededores y justifican la presencia de los ajos como un motivo ornamental típico de la región. El rapto de la hija del posadero y la vampirización de éste proporcionan a los protagonistas pistas sufi"
+    },
+    {
+      "id": "tt0050166",
+      "type": "movie",
+      "name": "La esclava libre",
+      "year": 1957,
+      "poster": "https://blogger.googleusercontent.com/img/a/AVvXsEhd6NWbXnQB7CdIPf86ksg8OMa5ypINX4gUDMzBXWsN7MglheBO31OGmSafx0YaYVq28D81-eabDJgw5xjWUCyJP7zu-kyFkjEXtZECKoNF7kCLGJCD067h6TDUrK-Jm8g_9DQ1zgYZ-HkwpdCOcShs2qiK_NKiyk9kUCN8CHYfAH6DIchv1f3vxadJeQ=s320",
+      "background": "https://blogger.googleusercontent.com/img/a/AVvXsEhd6NWbXnQB7CdIPf86ksg8OMa5ypINX4gUDMzBXWsN7MglheBO31OGmSafx0YaYVq28D81-eabDJgw5xjWUCyJP7zu-kyFkjEXtZECKoNF7kCLGJCD067h6TDUrK-Jm8g_9DQ1zgYZ-HkwpdCOcShs2qiK_NKiyk9kUCN8CHYfAH6DIchv1f3vxadJeQ=s320",
+      "description": "Amantha Starr es una bella y rica joven que vive con su padre en una lujosa plantación sureña. Pero, cuando éste muere, la acusan de ser hija de una sirvienta negra, por lo que es despojada de sus tierras y convertida en esclava. Trasladada a Nueva Orleáns para ser vendida, un apuesto caballero la compra en una subasta de esclavos. \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
+    },
+    {
+      "id": "tt0076504",
+      "type": "movie",
+      "name": "Orca",
+      "year": 1977,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijNe97bI9V5TBclzNZpnB77u-mEcGTpTylB9-P8Zz9M6FqisGKlYF2BKKpCYdNCKOzxP5qFe9B_b1jiWHq82JKYBJoH29BCW9C8BYKqL03O2EWrc9sVfdi_vByaqhyyaPFm3C7bbLThXITgBqXssfOYbMvWxFEEuTouH-RWwftAgteZE5RX5JozGES-726/s320/orca-la-ballena-asesina-orca-the-killer-whale-1977-michael-anderson-blu-ray-blu-ray-.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijNe97bI9V5TBclzNZpnB77u-mEcGTpTylB9-P8Zz9M6FqisGKlYF2BKKpCYdNCKOzxP5qFe9B_b1jiWHq82JKYBJoH29BCW9C8BYKqL03O2EWrc9sVfdi_vByaqhyyaPFm3C7bbLThXITgBqXssfOYbMvWxFEEuTouH-RWwftAgteZE5RX5JozGES-726/s320/orca-la-ballena-asesina-orca-the-killer-whale-1977-michael-anderson-blu-ray-blu-ray-.jpg"
+    },
+    {
+      "id": "tt0031826",
+      "type": "movie",
+      "name": "La vida privada de Elizabeth y Essex",
+      "year": 1939,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixhVUdrzhp4NLFUcg_suYHfbeKtnhl8LqUA_b_SQQJXot2lXcmr6aluMudyxVizf_eHLuvk2RR05Km04nV06DYnXbz3fX8P4AiohuC1P80fweVeAqJUfrUXaYCjgUixuL9SmQZXa2dIFs3TgtjTbEWoXowhnu097Kz7o3iRCiMn4lYwGSYwPpvs6S1RFh2/s320/PLOEE.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixhVUdrzhp4NLFUcg_suYHfbeKtnhl8LqUA_b_SQQJXot2lXcmr6aluMudyxVizf_eHLuvk2RR05Km04nV06DYnXbz3fX8P4AiohuC1P80fweVeAqJUfrUXaYCjgUixuL9SmQZXa2dIFs3TgtjTbEWoXowhnu097Kz7o3iRCiMn4lYwGSYwPpvs6S1RFh2/s320/PLOEE.jpg",
+      "description": "Mezcla de biografía histórica y drama romántico que narra las relaciones entre la ya madura Isabel I Tudor, reina de Inglaterra (1558-1603) y el elegante Conde de Essex. \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
+    },
+    {
+      "id": "tt0093437",
+      "type": "movie",
+      "name": "Jóvenes ocultos",
+      "year": 1987,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitga7XL7DkQZRvplylWXnoMyiy5XKe3-nLHqTYYn8HLfMfLiRGql2uP19J8yhn6ItTzrRzOzAs0gKFmPGF9g5kRhBOdQVglQOQJ1sjDjwsbAtrucmARD-LjvXBlym7FrnE3M7ZVw4RTpLZVHp0fw-N2IvnQQYExFjFXG93_WR4qf18DhOL1_naziCClszO/s320/lost.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitga7XL7DkQZRvplylWXnoMyiy5XKe3-nLHqTYYn8HLfMfLiRGql2uP19J8yhn6ItTzrRzOzAs0gKFmPGF9g5kRhBOdQVglQOQJ1sjDjwsbAtrucmARD-LjvXBlym7FrnE3M7ZVw4RTpLZVHp0fw-N2IvnQQYExFjFXG93_WR4qf18DhOL1_naziCClszO/s320/lost.jpg"
+    },
+    {
+      "id": "tt0074157",
+      "type": "movie",
+      "name": "En el corazón de la tierra",
+      "year": 1976,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnzFq8B9SNj9_nIP_WGWjfH7nvaFvtBIoxumCzkS0YuPSxLB2Gp42hUtU43GRxJllW4OhklmziQ-UhvU4p82wWE2_JOfGswhMq0AaUa55DN0_Qtg5a0cjrM9aV8_mwkOIDJ_T4NZY46r2A/s320/91MmYWIIoeL._AC_SL1500_.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnzFq8B9SNj9_nIP_WGWjfH7nvaFvtBIoxumCzkS0YuPSxLB2Gp42hUtU43GRxJllW4OhklmziQ-UhvU4p82wWE2_JOfGswhMq0AaUa55DN0_Qtg5a0cjrM9aV8_mwkOIDJ_T4NZY46r2A/s320/91MmYWIIoeL._AC_SL1500_.jpg",
+      "description": "En Inglaterra, el científico victoriano Abner Perry ha creado una máquina capaz de viajar al centro de la tierra. El y su ayudante David Innes deciden probarla, pero la máquina pronto escapa de su control y van a parar a una tierra prehistórica. Allí son capturados por una tribu de reptiles inteligentes que tienen esclavizados a otros humanos gracias a su potente control mental. Durante su cautiverio, David conoce a la princesa Dia, una bellísima nativa humana. Cuando ella es destinada a ser la siguiente víctima de un sacrificio, David liderará la rebelión de los humanos para salvarla... \" wid"
+    },
+    {
+      "id": "tt0055719",
+      "type": "movie",
+      "name": "El león de Esparta",
+      "year": 1962,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVTwId3C6BEoQVm0JSDIOwmpmHE3ocuxcvlaCUdZKjAmaZNmBJvdLv97MKwK0b6iuNS0hjC4vbdVi5mHgcMASu48oj5B8ZBxpaC9_xfXM7LlE8f_P83IDV7VBRwfyWZIZlLsFkunB3Zotr/s320/9170wNbLbFL._SL1500_.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVTwId3C6BEoQVm0JSDIOwmpmHE3ocuxcvlaCUdZKjAmaZNmBJvdLv97MKwK0b6iuNS0hjC4vbdVi5mHgcMASu48oj5B8ZBxpaC9_xfXM7LlE8f_P83IDV7VBRwfyWZIZlLsFkunB3Zotr/s320/9170wNbLbFL._SL1500_.jpg",
+      "description": "Grecia, año 480 a.C. Trescientos soldados espartanos capitaneados por el general Leónidas se enfrentan al poderosísimo ejército persa de Jerjes en la batalla de las Termópilas. Alguien le hace saber al general que el enemigo es tan poderoso que sus flechas \"oscurecerán el cielo\". \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
+    },
+    {
+      "id": "tt0031398",
+      "type": "movie",
+      "name": "Gunga Din",
+      "year": 1939,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjF6mxqwYTVQe6vCafIn3t0G1KMjZLfb0DrOYRsAz4F6jLl7ZcDzpuLLCO5jgtEYeyLxPlcbbmAce6JKbuNk2RFjCNMGb6IynarS23q8LFDK7ljf5UeaL9wzeqcN9nPTFLuWvD7j04HWqU1AxlRx8sVRtZJd5vZ_vB_PaB8dZVSVta723lqnde970bQ-Zif/s320/Captura%20de%20pantalla%202026-10-03%20094445.png",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjF6mxqwYTVQe6vCafIn3t0G1KMjZLfb0DrOYRsAz4F6jLl7ZcDzpuLLCO5jgtEYeyLxPlcbbmAce6JKbuNk2RFjCNMGb6IynarS23q8LFDK7ljf5UeaL9wzeqcN9nPTFLuWvD7j04HWqU1AxlRx8sVRtZJd5vZ_vB_PaB8dZVSVta723lqnde970bQ-Zif/s320/Captura%20de%20pantalla%202026-10-03%20094445.png"
+    },
+    {
+      "id": "tt0080474",
+      "type": "movie",
+      "name": "Brubaker",
+      "year": 1980,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjqbLeBgyDOSlsyJUZviy0k6TouGMRcsj9c0YoeKvNeLEJ6XAAQDqqUqSHFYoGBvDMgR6Wz7sE4hbWy2CRVLQrHDFXCcHWBj2zuEnZxDaETWCbMFOtr1YNn6LxzlkloReZN05jTF_jWRssZcxeboUSGlVYXK8GiZOu8cClAO7HFWLJSUq-uoBYsOwWKne0X/s320/81Sxg4STzHL._AC_UF1000,1000_QL80_.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjqbLeBgyDOSlsyJUZviy0k6TouGMRcsj9c0YoeKvNeLEJ6XAAQDqqUqSHFYoGBvDMgR6Wz7sE4hbWy2CRVLQrHDFXCcHWBj2zuEnZxDaETWCbMFOtr1YNn6LxzlkloReZN05jTF_jWRssZcxeboUSGlVYXK8GiZOu8cClAO7HFWLJSUq-uoBYsOwWKne0X/s320/81Sxg4STzHL._AC_UF1000,1000_QL80_.jpg",
+      "description": "Drama basado en la historia real de Tom Murtom, el director de prisiones que conmocionó el mundo político de Arkansas al destapar los escandalosos abusos y asesinatos que tuvieron lugar en la prisión estatal. Antes de presentarse como el nuevo alcaide, Brubaker (Redford) se hace pasar por un preso recién llegado, gracias a lo cual descubre que la situación en la cárcel es de corrupción endémica. Sus esfuerzos por reformar y sanear el sistema lo colocan en una situación muy peligrosa, sobre todo cuando insiste en investigar una serie de asesinatos que se cometieron unos años antes. \" width=\"853"
+    },
+    {
+      "id": "tt0046816",
+      "type": "movie",
+      "name": "El motín del Caine",
+      "year": 1954,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmgTgHvPOuRNhQLpf71KVJaOnDq3Z-_LNEpuCiRsvusj2rCYz3ttBqGbDjyPCdlOpB10x1YVnnwtqQIsCbIP4gjkyMf9UC0DfyNLlU0QggsFixonb42R5EpRS-yz8Ih-WEnpkLx1hJJISXfZtXnahpXUf-0sNDcAZ8y4YHzyhM1C_bO5gXL4X-m_sFzg/s320/motin.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmgTgHvPOuRNhQLpf71KVJaOnDq3Z-_LNEpuCiRsvusj2rCYz3ttBqGbDjyPCdlOpB10x1YVnnwtqQIsCbIP4gjkyMf9UC0DfyNLlU0QggsFixonb42R5EpRS-yz8Ih-WEnpkLx1hJJISXfZtXnahpXUf-0sNDcAZ8y4YHzyhM1C_bO5gXL4X-m_sFzg/s320/motin.jpg",
+      "description": "El estricto capitán Queeg (Humphrey Bogart), un hombre aquejado de agotamiento nervioso y fobias neuróticas, asume el mando del Caine, un dragaminas norteamericano cuya tripulación carece de disciplina. En contra de la opinión de los demás oficiales, introduce cambios y toma medidas tan arbitrarias que la tripulación empieza a considerarlo un neurótico peligroso. Durante una tempestad, Queeg pierde el control de la nave; entonces, el segundo oficial lo obliga a dejar el mando y lo releva. Este incidente dará lugar a un consejo de guerra \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscr"
+    },
+    {
+      "id": "tt0042041",
+      "type": "movie",
+      "name": "Al rojo vivo",
+      "year": 1949,
+      "poster": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrQHgb5Vkfb1vwOdiRNkvOpURKwioGxl71tohLc6GwJp6TrRqAW9vhAL4hRHPGsMJ8EnkiaLTDEM4Sn-8ptAltAmiRZ3RhMYm2e5n9NqFA2Sa1ZiE02QlZS-sy-uIX3zHb729AYP2UjNiz/s320/rojo+vivo.jpg",
+      "background": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgrQHgb5Vkfb1vwOdiRNkvOpURKwioGxl71tohLc6GwJp6TrRqAW9vhAL4hRHPGsMJ8EnkiaLTDEM4Sn-8ptAltAmiRZ3RhMYm2e5n9NqFA2Sa1ZiE02QlZS-sy-uIX3zHb729AYP2UjNiz/s320/rojo+vivo.jpg",
+      "description": "Después de asaltar un tren que transportaba 300.000 dólares y asesinar a los maquinistas, Cody Jarret y su banda huyen con el dinero, pero son perseguidos por agentes federales que sospechan que Cody es el autor del robo. Una vez preparada una coartada perfecta, Cody se entrega a la policía y es condenado sólo a dos años de prisión; sin embargo, los agentes del Tesoro, convencidos de que fue el cerebro del asalto, le tienden una trampa. \" width=\"853\" height=\"450\" frameborder=\"0\" allow=\"fullscreen\" allowfullscreen>"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "UHD-1080P",
+      "title": "ClasicoFilm · UHD-1080P · MP4",
+      "url": "https://huggingface.co/datasets/oscar3553/clasicofilm-videos/resolve/main/083.mp4"
+    }
+  ]
+}

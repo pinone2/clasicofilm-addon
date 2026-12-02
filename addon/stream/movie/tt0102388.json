@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "MP4",
+      "title": "ClasicoFilm · MP4 · MP4",
+      "url": "https://huggingface.co/datasets/oscar3553/clasicofilm-videos/resolve/main/066.mp4"
+    }
+  ]
+}
